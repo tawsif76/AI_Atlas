@@ -29,9 +29,9 @@ aliases: [intuitions, Karpathy intuitions]
 ## How to keep a network healthy
 
 - **Backpropagation is a leaky abstraction.** You must know what is inside. → [5](../Neural%20Networks%20Zero%20to%20Hero/05%20Backprop%20by%20Hand%20with%20Tensors.md)
-- **Do not be confidently wrong at the start.** → [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md)
-- **A flat region has no gradient.** A neuron that stays there is dead. → [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md)
-- **If you want standard values, make them standard.** This is normalization. → [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md)
+- **Do not be confidently wrong at the start.** → [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md)
+- **A flat region has no gradient.** A neuron that stays there is dead. → [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md)
+- **If you want standard values, make them standard.** This is normalization. → [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md)
 - **Residual connections are a highway for gradients.** → [7](../Neural%20Networks%20Zero%20to%20Hero/07%20Building%20GPT.md)
 
 ## How language models work

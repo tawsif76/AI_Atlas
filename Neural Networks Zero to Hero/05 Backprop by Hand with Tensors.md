@@ -113,4 +113,4 @@ The final backward pass for the full network has about 20 lines. It gives the sa
 > All zeros. $p - y = 0$ for each character, so nothing changes.
 
 ---
-Related: This note does the work of [01 Micrograd and Backpropagation](01%20Micrograd%20and%20Backpropagation.md) with tensors. It uses the network from [04 Activations, Gradients and BatchNorm](04%20Activations%2C%20Gradients%20and%20BatchNorm.md). [Training Playbook](../Concepts/Training%20Playbook.md)
+Related: This note does the work of [01 Micrograd and Backpropagation](01%20Micrograd%20and%20Backpropagation.md) with tensors. It uses the network from [04 Activations, Gradients and BatchNorm](04%20Activations,%20Gradients%20and%20BatchNorm.md). [Training Playbook](../Concepts/Training%20Playbook.md)

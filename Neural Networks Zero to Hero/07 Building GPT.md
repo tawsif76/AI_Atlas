@@ -168,4 +168,4 @@ This is only the first stage, **pretraining**. The result completes documents. I
 > A convolution has a fixed layout in space. Attention treats its input as a set, so you must add the position yourself.
 
 ---
-Related: This note uses normalization from [04 Activations, Gradients and BatchNorm](04%20Activations%2C%20Gradients%20and%20BatchNorm.md) and replaces the fixed tree of [06 WaveNet](06%20WaveNet.md). [09 GPT Tokenizer](09%20GPT%20Tokenizer.md) replaces characters with better tokens. [10 Reproducing GPT-2](10%20Reproducing%20GPT-2.md) builds the full-size model.
+Related: This note uses normalization from [04 Activations, Gradients and BatchNorm](04%20Activations,%20Gradients%20and%20BatchNorm.md) and replaces the fixed tree of [06 WaveNet](06%20WaveNet.md). [09 GPT Tokenizer](09%20GPT%20Tokenizer.md) replaces characters with better tokens. [10 Reproducing GPT-2](10%20Reproducing%20GPT-2.md) builds the full-size model.

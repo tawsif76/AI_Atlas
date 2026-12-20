@@ -11,24 +11,24 @@ Short definitions. Each one links to the note that explains the term.
 
 | Term | Meaning | Note |
 |---|---|---|
-| **Activation function** | A curve, such as tanh or ReLU, that lets a network learn functions that are not linear | [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md) |
+| **Activation function** | A curve, such as tanh or ReLU, that lets a network learn functions that are not linear | [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md) |
 | **AdamW** | An optimizer that adjusts the step for each parameter | [10](../Neural%20Networks%20Zero%20to%20Hero/10%20Reproducing%20GPT-2.md) |
 | **Attention** | Tokens collect information from other tokens, with weights that depend on the data | [7](../Neural%20Networks%20Zero%20to%20Hero/07%20Building%20GPT.md) |
 | **Backpropagation** | The chain rule, applied from the loss back to every weight | [1](../Neural%20Networks%20Zero%20to%20Hero/01%20Micrograd%20and%20Backpropagation.md) |
 | **Base model** | A model after pretraining. It completes documents. | [8](../Neural%20Networks%20Zero%20to%20Hero/08%20State%20of%20GPT.md) |
 | **Batch** | The examples that the model processes in one step | [3](../Neural%20Networks%20Zero%20to%20Hero/03%20MLP%20Language%20Model.md) |
-| **BatchNorm** | Makes each neuron standard over the batch | [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md) |
+| **BatchNorm** | Makes each neuron standard over the batch | [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md) |
 | **Bigram** | Two characters or tokens in sequence | [2](../Neural%20Networks%20Zero%20to%20Hero/02%20Bigram%20Language%20Model.md) |
 | **BPE** | Byte pair encoding. It joins the most common pair again and again. | [9](../Neural%20Networks%20Zero%20to%20Hero/09%20GPT%20Tokenizer.md) |
 | **Broadcasting** | PyTorch copies a smaller tensor to match a larger one | [2](../Neural%20Networks%20Zero%20to%20Hero/02%20Bigram%20Language%20Model.md) |
 | **Context length** | The maximum number of tokens that the model can see. Also called block size. | [7](../Neural%20Networks%20Zero%20to%20Hero/07%20Building%20GPT.md) |
 | **Cross-entropy** | The usual loss for classification: −log of the probability of the correct answer | [5](../Neural%20Networks%20Zero%20to%20Hero/05%20Backprop%20by%20Hand%20with%20Tensors.md) |
 | **DDP** | Distributed data parallel. Many GPUs train one model together. | [10](../Neural%20Networks%20Zero%20to%20Hero/10%20Reproducing%20GPT-2.md) |
-| **Dead neuron** | A neuron that never gets a gradient | [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md) |
+| **Dead neuron** | A neuron that never gets a gradient | [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md) |
 | **Dropout** | Sets random values to 0 in training to reduce overfitting | [7](../Neural%20Networks%20Zero%20to%20Hero/07%20Building%20GPT.md) |
 | **Embedding** | A learned vector that represents a token | [3](../Neural%20Networks%20Zero%20to%20Hero/03%20MLP%20Language%20Model.md) |
 | **Epoch** | One full pass over the training data | [10](../Neural%20Networks%20Zero%20to%20Hero/10%20Reproducing%20GPT-2.md) |
-| **Fan-in** | The number of inputs to a neuron | [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md) |
+| **Fan-in** | The number of inputs to a neuron | [4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md) |
 | **Fine-tuning** | More training on special data after pretraining | [8](../Neural%20Networks%20Zero%20to%20Hero/08%20State%20of%20GPT.md) |
 | **Flash attention** | A fast way to calculate attention with little memory traffic | [10](../Neural%20Networks%20Zero%20to%20Hero/10%20Reproducing%20GPT-2.md) |
 | **Gradient** | The derivative of the loss for each parameter | [1](../Neural%20Networks%20Zero%20to%20Hero/01%20Micrograd%20and%20Backpropagation.md) |

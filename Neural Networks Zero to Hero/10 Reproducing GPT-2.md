@@ -173,4 +173,4 @@ One pass (10 billion tokens, about 2 hours) is already enough to beat GPT-2 124M
 > The models must start identical. The data must differ, or all GPUs would calculate the same gradient.
 
 ---
-Related: [07 Building GPT](07%20Building%20GPT.md) explains each part of the model. [04 Activations, Gradients and BatchNorm](04%20Activations%2C%20Gradients%20and%20BatchNorm.md) explains why initialization matters. [09 GPT Tokenizer](09%20GPT%20Tokenizer.md) explains the number 50,257. [Training Playbook](../Concepts/Training%20Playbook.md)
+Related: [07 Building GPT](07%20Building%20GPT.md) explains each part of the model. [04 Activations, Gradients and BatchNorm](04%20Activations,%20Gradients%20and%20BatchNorm.md) explains why initialization matters. [09 GPT Tokenizer](09%20GPT%20Tokenizer.md) explains the number 50,257. [Training Playbook](../Concepts/Training%20Playbook.md)

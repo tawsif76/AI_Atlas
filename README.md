@@ -6,7 +6,13 @@ Right now it has my notes on Andrej Karpathy's [Neural Networks: Zero to Hero](h
 
 **Start here: [MOC](MOC.md)**. MOC means Map of Content. It links to every note.
 
-![From one character to a full transformer](Concepts/figures/series-journey.png)
+## The map
+
+[![Map of all notes and their links](https://tawsif76.github.io/AI_Atlas/map.svg)](https://tawsif76.github.io/AI_Atlas/)
+
+Each dot is a note. Each line is a link between two notes. The map updates on its own when I push new notes.
+
+**[Open the interactive map](https://tawsif76.github.io/AI_Atlas/)** to drag the dots, zoom in, and click a note to read it.
 
 ## How to use it
 

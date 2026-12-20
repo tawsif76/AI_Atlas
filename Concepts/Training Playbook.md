@@ -12,7 +12,7 @@ aliases: [training checklist, debugging neural networks]
 
 ## 1. Before training
 
-- [ ] **Calculate the expected first loss.** For $C$ classes it is $\ln(C)$. If the real loss is much higher, the model is confidently wrong. → [Lecture 4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md)
+- [ ] **Calculate the expected first loss.** For $C$ classes it is $\ln(C)$. If the real loss is much higher, the model is confidently wrong. → [Lecture 4](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md)
 - [ ] **Overfit one small batch.** The loss must go almost to 0. If not, there is a bug. → [Lecture 3](../Neural%20Networks%20Zero%20to%20Hero/03%20MLP%20Language%20Model.md)
 - [ ] **Compare with a simple baseline**, such as random guesses or a bigram model. → [Lecture 2](../Neural%20Networks%20Zero%20to%20Hero/02%20Bigram%20Language%20Model.md)
 - [ ] **Split the data:** train, validation and test. Use the test set very rarely.
@@ -76,4 +76,4 @@ These bugs give **no error message**. The network still trains, but badly.
 Measure in **tokens per second**.
 
 ---
-Related: [Glossary](Glossary.md), [Big Ideas](Big%20Ideas.md), [04 Activations, Gradients and BatchNorm](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md), [10 Reproducing GPT-2](../Neural%20Networks%20Zero%20to%20Hero/10%20Reproducing%20GPT-2.md)
+Related: [Glossary](Glossary.md), [Big Ideas](Big%20Ideas.md), [04 Activations, Gradients and BatchNorm](../Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md), [10 Reproducing GPT-2](../Neural%20Networks%20Zero%20to%20Hero/10%20Reproducing%20GPT-2.md)

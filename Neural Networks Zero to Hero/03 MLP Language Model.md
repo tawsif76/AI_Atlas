@@ -117,4 +117,4 @@ Each time you look at the test loss and then change something, you train on the 
 > Learning rates act on a scale of multiplication. The step from 0.001 to 0.01 matters as much as the step from 0.1 to 1.
 
 ---
-Related: This note extends [02 Bigram Language Model](02%20Bigram%20Language%20Model.md). [04 Activations, Gradients and BatchNorm](04%20Activations%2C%20Gradients%20and%20BatchNorm.md) fixes the start of training. [06 WaveNet](06%20WaveNet.md) uses a longer context. [Training Playbook](../Concepts/Training%20Playbook.md)
+Related: This note extends [02 Bigram Language Model](02%20Bigram%20Language%20Model.md). [04 Activations, Gradients and BatchNorm](04%20Activations,%20Gradients%20and%20BatchNorm.md) fixes the start of training. [06 WaveNet](06%20WaveNet.md) uses a longer context. [Training Playbook](../Concepts/Training%20Playbook.md)

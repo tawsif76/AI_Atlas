@@ -178,4 +178,4 @@ The full micrograd library has about 150 lines of code. Large models such as GPT
 > The data is fixed. We can change only the parameters.
 
 ---
-Related: [04 Activations, Gradients and BatchNorm](04%20Activations%2C%20Gradients%20and%20BatchNorm.md) shows what goes wrong with gradients in deep networks. [05 Backprop by Hand with Tensors](05%20Backprop%20by%20Hand%20with%20Tensors.md) repeats this work with tensors. [Glossary](../Concepts/Glossary.md)
+Related: [04 Activations, Gradients and BatchNorm](04%20Activations,%20Gradients%20and%20BatchNorm.md) shows what goes wrong with gradients in deep networks. [05 Backprop by Hand with Tensors](05%20Backprop%20by%20Hand%20with%20Tensors.md) repeats this work with tensors. [Glossary](../Concepts/Glossary.md)

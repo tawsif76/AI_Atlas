@@ -95,4 +95,4 @@ This lecture also rebuilt the main parts of `torch.nn`: `Embedding`, `Flatten`, 
 > $2^3 = 8$.
 
 ---
-Related: This note extends [03 MLP Language Model](03%20MLP%20Language%20Model.md) and uses the layers from [04 Activations, Gradients and BatchNorm](04%20Activations%2C%20Gradients%20and%20BatchNorm.md). [07 Building GPT](07%20Building%20GPT.md) replaces the fixed tree with attention, so each token chooses what to look at.
+Related: This note extends [03 MLP Language Model](03%20MLP%20Language%20Model.md) and uses the layers from [04 Activations, Gradients and BatchNorm](04%20Activations,%20Gradients%20and%20BatchNorm.md). [07 Building GPT](07%20Building%20GPT.md) replaces the fixed tree with attention, so each token chooses what to look at.

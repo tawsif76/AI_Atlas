@@ -24,7 +24,7 @@ By Andrej Karpathy. Ten lectures, about 19 hours. [Playlist](https://www.youtube
 | [01 Micrograd and Backpropagation](Neural%20Networks%20Zero%20to%20Hero/01%20Micrograd%20and%20Backpropagation.md) | How a network learns |
 | [02 Bigram Language Model](Neural%20Networks%20Zero%20to%20Hero/02%20Bigram%20Language%20Model.md) | What a language model is, and what the loss means |
 | [03 MLP Language Model](Neural%20Networks%20Zero%20to%20Hero/03%20MLP%20Language%20Model.md) | Embeddings and the basic skills of training |
-| [04 Activations, Gradients and BatchNorm](Neural%20Networks%20Zero%20to%20Hero/04%20Activations%2C%20Gradients%20and%20BatchNorm.md) | How to keep a network healthy |
+| [04 Activations, Gradients and BatchNorm](Neural%20Networks%20Zero%20to%20Hero/04%20Activations,%20Gradients%20and%20BatchNorm.md) | How to keep a network healthy |
 | [05 Backprop by Hand with Tensors](Neural%20Networks%20Zero%20to%20Hero/05%20Backprop%20by%20Hand%20with%20Tensors.md) | What gradients really do |
 | [06 WaveNet](Neural%20Networks%20Zero%20to%20Hero/06%20WaveNet.md) | Why to mix information slowly |
 | [07 Building GPT](Neural%20Networks%20Zero%20to%20Hero/07%20Building%20GPT.md) | Attention and the transformer |

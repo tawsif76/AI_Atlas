@@ -1,22 +1,51 @@
 {
   "collapse-filter": true,
-  "search": "",
+  "search": "-path:Templates -file:README",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
-  "collapse-display": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "file:MOC",
+      "color": {
+        "a": 1,
+        "rgb": 16103485
+      }
+    },
+    {
+      "query": "path:Concepts",
+      "color": {
+        "a": 1,
+        "rgb": 10980346
+      }
+    },
+    {
+      "query": "path:\"Neural Networks Zero to Hero\"",
+      "color": {
+        "a": 1,
+        "rgb": 5020661
+      }
+    },
+    {
+      "query": "path:Agents",
+      "color": {
+        "a": 1,
+        "rgb": 2997659
+      }
+    }
+  ],
+  "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
+  "nodeSizeMultiplier": 1.4,
+  "lineSizeMultiplier": 0.7,
   "collapse-forces": true,
   "centerStrength": 0.518713248970312,
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
   "scale": 1,
-  "close": false
+  "close": true
 }
