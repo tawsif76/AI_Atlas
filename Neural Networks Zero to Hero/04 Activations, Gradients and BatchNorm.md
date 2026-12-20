@@ -40,7 +40,7 @@ Tanh changes any number to a value from −1 to 1. The backward pass of tanh mul
 > [!tip] Intuition: the flat tail
 > In the flat part, you can change the input and the output does not move. So the weights before it have no effect on the loss. No effect means no gradient. ([0:16](https://youtu.be/P6sfmUTpUmc?t=960))
 
-**Dead neurons.** If a neuron is in the flat part for *every* example, it never gets a gradient and never learns. Karpathy calls this "permanent brain damage". ReLU has the same problem, because it is exactly flat below 0. A ReLU neuron can also die during training. One very large update can push it to a place where no example activates it again. ([0:21](https://youtu.be/P6sfmUTpUmc?t=1260))
+**Dead neurons.** If a neuron is in the flat part for *every* example, it never gets a gradient and never learns. This is like permanent brain damage for the network. ReLU has the same problem, because it is exactly flat below 0. A ReLU neuron can also die during training. One very large update can push it to a place where no example activates it again. ([0:21](https://youtu.be/P6sfmUTpUmc?t=1260))
 
 **Fix:** make the inputs of tanh smaller. Multiply the first weights by 0.2 and the bias by 0.01.
 
@@ -72,7 +72,7 @@ $$\text{std}(W) = \frac{\text{gain}}{\sqrt{\text{fan\_in}}}$$
 
 *Six tanh layers with random inputs. With gain 1 the signal shrinks. With gain 3 it saturates. With 5/3 it stays stable.*
 
-A careful start was once critical. Karpathy says it was like the **balance of a pencil on your finger**. Three inventions made it less critical: residual connections, normalization layers, and better optimizers such as Adam. ([0:35](https://youtu.be/P6sfmUTpUmc?t=2100))
+A careful start was once critical. It was like the **balance of a pencil on your finger**. Three inventions made it less critical: residual connections, normalization layers, and better optimizers such as Adam. ([0:35](https://youtu.be/P6sfmUTpUmc?t=2100))
 
 ## 4. Batch normalization
 
@@ -100,7 +100,7 @@ With one example, there is no batch. So BatchNorm keeps a **running mean** and a
 Backpropagation does not train these two. They are **buffers**, not parameters. At test time, the layer uses them in place of the batch values. So the layer has two modes: training and evaluation.
 
 > [!warning] The price: examples are no longer independent
-> The output for one example now depends on the other random examples in the batch. This adds small random changes. The random changes have one good effect: they make overfitting harder. But this link between examples also causes many bugs. Karpathy's advice is to avoid BatchNorm when you can. Use LayerNorm or GroupNorm instead. ([1:16](https://youtu.be/P6sfmUTpUmc?t=4560))
+> The output for one example now depends on the other random examples in the batch. This adds small random changes. The random changes have one good effect: they make overfitting harder. But this link between examples also causes many bugs. Avoid BatchNorm when you can. Use LayerNorm or GroupNorm instead. ([1:16](https://youtu.be/P6sfmUTpUmc?t=4560))
 
 ## 5. Why do we need activation functions?
 

@@ -56,7 +56,7 @@ The algorithm does not change. Only the data changes: from large and mixed to **
 4. Tokens in answers with high scores become more probable. Tokens in answers with low scores become less probable.
 
 > [!tip] Why does RLHF help? To judge is easier than to create
-> Try to write a good haiku about paper clips. It is hard. Now look at three haikus and choose the best one. It is easy. Comparisons use human judgment much better than written examples do. Karpathy gives this as one possible reason, not as a proven fact. ([0:17](https://youtu.be/bZQun8Y4L2A?t=1020))
+> Try to write a good haiku about paper clips. It is hard. Now look at three haikus and choose the best one. It is easy. Comparisons use human judgment much better than written examples do. This is one possible reason, not a proven fact. ([0:17](https://youtu.be/bZQun8Y4L2A?t=1020))
 
 **The cost:** RLHF models lose variety. If you want many different ideas, a base model can be better. Example: "Here are 7 Pokemon names. Give me more." ([0:18](https://youtu.be/bZQun8Y4L2A?t=1080))
 
@@ -116,7 +116,7 @@ flowchart LR
 
 ## Fine-tuning
 
-Fine-tuning changes the weights. Methods such as **LoRA** train only small parts of the model, so they are cheaper. SFT is possible for many teams. Karpathy's advice in 2023 was not to build your own RLHF.
+Fine-tuning changes the weights. Methods such as **LoRA** train only small parts of the model, so they are cheaper. SFT is possible for many teams. RLHF is much harder. As of 2023, it was better not to build your own.
 
 ## The order of work
 
@@ -127,7 +127,7 @@ Fine-tuning changes the weights. Methods such as **LoRA** train only small parts
 
 ## Limits
 
-LLMs can be biased, invent facts and make errors in logic. They have a knowledge cutoff. Attacks exist, such as prompt injection. His advice at that time: use them in low-risk work, with a person in control. Think of **copilots**, not fully autonomous agents.
+LLMs can be biased, invent facts and make errors in logic. They have a knowledge cutoff. Attacks exist, such as prompt injection. As of 2023, the safe choice was to use them in low-risk work, with a person in control. Think of **copilots**, not fully autonomous agents.
 
 ## Check yourself
 

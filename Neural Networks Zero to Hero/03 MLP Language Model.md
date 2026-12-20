@@ -20,7 +20,7 @@ Video: [Building makemore Part 2: MLP](https://www.youtube.com/watch?v=TCH_1BHY5
 
 A count table cannot do this. In a table, each context is separate from all others.
 
-The embeddings start at random positions. Backpropagation moves them, like all other parameters. After training, Karpathy plots the 2D embeddings of the letters ([1:05](https://youtu.be/TCH_1BHY58I?t=3900)):
+The embeddings start at random positions. Backpropagation moves them, like all other parameters. After training, you can plot the 2D embeddings of the letters ([1:05](https://youtu.be/TCH_1BHY58I?t=3900)):
 
 - The vowels a, e, i, o, u form a group. The network sees them as almost interchangeable.
 - The letter q and the token `.` sit far away. They behave in special ways.
@@ -97,7 +97,7 @@ Each time you look at the test loss and then change something, you train on the 
 | Train ≈ dev, both high | **Underfitting.** The model is too small. | Make the model larger |
 | Train much lower than dev | **Overfitting.** The model memorizes. | More data or more regularization |
 
-**Find the bottleneck.** In the lecture, a hidden layer of 300 neurons instead of 100 helped only a little. The problem was the embedding. Two numbers are not enough to describe 27 characters. With 10 numbers, the loss improved. ([1:04](https://youtu.be/TCH_1BHY58I?t=3840))
+**Find the bottleneck.** In one test, a hidden layer of 300 neurons instead of 100 helped only a little. The problem was the embedding. Two numbers are not enough to describe 27 characters. With 10 numbers, the loss improved. ([1:04](https://youtu.be/TCH_1BHY58I?t=3840))
 
 | Model | Dev loss |
 |---|---|

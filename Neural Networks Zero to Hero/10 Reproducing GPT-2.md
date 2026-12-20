@@ -13,9 +13,9 @@ video: l8pRSuU81PU
 
 Video: [Let's reproduce GPT-2 (124M)](https://www.youtube.com/watch?v=l8pRSuU81PU) (4 h 1 min)
 
-OpenAI released GPT-2 in 2019. At the time of the video (2024), you could reproduce this size in about one hour for about 10 dollars.
+OpenAI released GPT-2 in 2019. In 2024, you could reproduce this size in about one hour for about 10 dollars.
 
-**Two papers, two halves.** GPT-2 has public weights but few training details. GPT-3 has many details but no public weights. The two models are very similar, so the video uses both.
+**Two papers, two halves.** GPT-2 has public weights but few training details. GPT-3 has many details but no public weights. The two models are very similar, so this note uses both.
 
 # Part 1: The model
 
@@ -32,7 +32,7 @@ OpenAI released GPT-2 in 2019. At the time of the video (2024), you could reprod
 > [!tip] Intuition: attention is *reduce*, the MLP is *map*
 > Attention collects information from many tokens. The MLP then works on each token alone. A transformer is a repeated map-reduce. ([0:20](https://youtu.be/l8pRSuU81PU?t=1200))
 
-**First step: load the real weights.** Karpathy first loads OpenAI's weights into his own code. If the model writes good text, the code is correct. Only then does he train from zero.
+**First step: load the real weights.** Load OpenAI's weights into your own code. If the model writes good text, the code is correct. Only then train from zero.
 
 ## Weight tying
 
@@ -51,7 +51,7 @@ The reason: two similar tokens should have similar vectors at the input. They sh
 
 ## Two checks before real training
 
-1. The first loss must be near $\ln(50257) \approx 10.8$. He gets about 11.
+1. The first loss must be near $\ln(50257) \approx 10.8$. A result of about 11 is fine.
 2. The model must be able to **overfit one batch**. The loss goes almost to 0. ([1:00](https://youtu.be/l8pRSuU81PU?t=3600))
 
 # Part 2: Make it fast
@@ -148,12 +148,12 @@ With gradient accumulation, share the gradients only after the last small batch.
 
 One pass (10 billion tokens, about 2 hours) is already enough to beat GPT-2 124M.
 
-> [!note] Why 10 times fewer tokens? He gives possible reasons, not proof ([3:44](https://youtu.be/l8pRSuU81PU?t=13440))
+> [!note] Why 10 times fewer tokens? Possible reasons, not proof ([3:44](https://youtu.be/l8pRSuU81PU?t=13440))
 > - The new data is cleaner.
 > - It is mostly English. GPT-2 perhaps also used its capacity for other languages, code and math.
-> - Some test questions may be in the training data. He cannot exclude this.
+> - Some test questions may be in the training data. This is possible, but not checked.
 
-**Open problems that he shows honestly:**
+**Open problems:**
 
 - The loss curve has a strange repeated pattern. The data was probably not shuffled well. Shuffle the documents again for each pass.
 - `torch.compile` broke the sampling and the evaluation code.

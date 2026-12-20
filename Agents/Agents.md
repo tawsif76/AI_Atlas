@@ -26,7 +26,7 @@ flowchart LR
 - **Tools:** the model does not know its own limits. Tell it when to use each tool.
 - **Reflection:** the model can find its own errors, but only if you ask it.
 - **Tree of Thoughts:** code keeps many partial answers and continues the best ones.
-- **AutoGPT:** the model keeps its own list of tasks. In 2023, Karpathy called it interesting but not ready for real use.
+- **AutoGPT:** the model keeps its own list of tasks. In 2023 it was interesting, but not ready for real use.
 - **Safety:** prompt injection is a risk. Keep a person in control.
 
 ---

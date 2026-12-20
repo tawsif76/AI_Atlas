@@ -2,7 +2,7 @@
 title: "Big Ideas"
 date: 2026-12-20
 tags: [intuition, summary]
-aliases: [intuitions, Karpathy intuitions]
+aliases: [intuitions]
 ---
 
 # Big Ideas

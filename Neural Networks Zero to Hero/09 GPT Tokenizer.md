@@ -90,9 +90,9 @@ GPT-2 has 256 bytes + 50,000 merges + 1 special token = **50,257** tokens.
 |---|---|---|
 | Can train | No, only encode and decode | Yes |
 | Merges | Bytes | Unicode code points. Rare ones become bytes (**byte fallback**). |
-| Karpathy's opinion | Clean | Efficient, but has many settings that can cause errors |
+| Quality | Clean | Efficient, but has many settings that can cause errors |
 
-His advice: use the GPT-4 tokens with tiktoken if you can. To train your own, use SentencePiece with great care and copy the settings of a known model. His own repository, `minbpe`, shows the algorithm in clear code.
+**Which one to use:** use the GPT-4 tokens with tiktoken if you can. To train your own, use SentencePiece with great care and copy the settings of a known model. The `minbpe` repository shows the algorithm in clear code.
 
 ## 6. Strange LLM behaviour, explained
 
@@ -122,8 +122,8 @@ You can cut images and video into patches and treat them as tokens. The transfor
 
 You can also train a few new tokens that replace a very long prompt (**gist tokens**). The model stays frozen. Only the new vectors learn.
 
-> [!quote] His final message
-> Do not ignore this stage. It has many sharp edges, also for security and safety. And "eternal glory goes to anyone who can get rid of it". ([2:10](https://youtu.be/zduSFxRajkE?t=7800))
+> [!warning] Do not skip this stage
+> Tokenization has many sharp edges, also for security and safety. A model that does not need it would be a great step forward. ([2:10](https://youtu.be/zduSFxRajkE?t=7800))
 
 ## Check yourself
 

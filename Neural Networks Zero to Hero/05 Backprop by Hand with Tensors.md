@@ -18,9 +18,9 @@ Video: [Building makemore Part 4: Becoming a Backprop Ninja](https://www.youtube
 > [!tip] Backpropagation is a leaky abstraction
 > You cannot connect any blocks you like and expect the network to train. Saturated neurons, dead neurons and exploding gradients are all invisible if you treat `backward()` as magic. You must know the internals to find the fault. ([0:01](https://youtu.be/q8SA3rM6ckI?t=60))
 
-**A real example.** Karpathy found public code that tried to limit very large *gradients*. The author limited the *loss* instead. A loss at its limit is constant, so its gradient is 0. The network then ignored exactly the examples that were hardest. ([0:02](https://youtu.be/q8SA3rM6ckI?t=120))
+**A real example.** Some public code tried to limit very large *gradients*. It limited the *loss* instead. A loss at its limit is constant, so its gradient is 0. The network then ignored exactly the examples that were hardest. ([0:02](https://youtu.be/q8SA3rM6ckI?t=120))
 
-About ten years before this lecture, everyone wrote the backward pass by hand. Nobody does it now, except as an exercise.
+Until about 2012, everyone wrote the backward pass by hand. Nobody does it now, except as an exercise.
 
 ## 2. Five rules that cover almost everything
 
@@ -44,7 +44,7 @@ For $D = A \cdot B + c$:
 
 $$dA = dD \cdot B^T \qquad dB = A^T \cdot dD \qquad dc = \text{sum of } dD \text{ over the rows}$$
 
-Karpathy says that he never remembers these formulas. He uses the shapes. ([0:50](https://youtu.be/q8SA3rM6ckI?t=3000))
+You do not need to remember these formulas. Use the shapes. ([0:50](https://youtu.be/q8SA3rM6ckI?t=3000))
 
 Example: `logits = h @ W2 + b2`.
 
@@ -94,7 +94,7 @@ You can do the same for batch normalization. Draw the graph first: $x \to \mu \t
 One nice detail: the gradient from $\sigma^2$ to $\mu$ is exactly 0, because $\mu$ is the mean of the $x$ values. ([1:42](https://youtu.be/q8SA3rM6ckI?t=6120))
 
 > [!warning] Divide by n or by n − 1?
-> For a small sample, division by $n$ gives a variance that is too low. Division by $n-1$ corrects this (**Bessel's correction**). The BatchNorm paper uses $n$ in training and $n-1$ at test time. Karpathy thinks this difference is a bug. He prefers $n-1$ in both. ([1:05](https://youtu.be/q8SA3rM6ckI?t=3900))
+> For a small sample, division by $n$ gives a variance that is too low. Division by $n-1$ corrects this (**Bessel's correction**). The BatchNorm paper uses $n$ in training and $n-1$ at test time. This difference is probably a bug. It is better to use $n-1$ in both. ([1:05](https://youtu.be/q8SA3rM6ckI?t=3900))
 
 ## 7. How to check your gradients
 

@@ -54,7 +54,7 @@ The fix is `x.mean((0, 1))` for inputs with three dimensions. The validation los
 > Code that runs is not always correct. Print the shape after every layer. Also check the shapes of internal values, such as the running mean.
 
 > [!bug] Forgot evaluation mode
-> Karpathy sampled with BatchNorm still in training mode. The batch had one example. The variance of one number is not defined, so the result was `nan`. Always change to evaluation mode before you test or sample. ([0:15](https://youtu.be/t3YJ5hKiMQ0?t=900))
+> Suppose you sample with BatchNorm still in training mode, and the batch has one example. The variance of one number is not defined, so the result is `nan`. Always change to evaluation mode before you test or sample. ([0:15](https://youtu.be/t3YJ5hKiMQ0?t=900))
 
 ## 4. Results
 
@@ -65,7 +65,7 @@ The fix is `x.mean((0, 1))` for inputs with three dimensions. The validation los
 | Tree, 8 characters | 22,000 | 2.022 |
 | Tree, larger | 76,000 | 1.993 |
 
-Read this table with care. Most of the gain came from **more context** and **more parameters**. At the same size, the tree was only a little better. Karpathy did not tune it. He says it is possible that a tuned flat model is just as good. ([0:55](https://youtu.be/t3YJ5hKiMQ0?t=3300))
+Read this table with care. Most of the gain came from **more context** and **more parameters**. At the same size, the tree was only a little better. The tree was not tuned. A tuned flat model is possibly just as good. ([0:55](https://youtu.be/t3YJ5hKiMQ0?t=3300))
 
 ## 5. What do convolutions add?
 
@@ -80,9 +80,9 @@ The name "DeAndre" gives 8 training examples, one for each position. Our code ru
 
 - Build a layer in a notebook first. Check all shapes. Then copy the code to the repository and start experiments there.
 - Expect to spend much time on tensor shapes.
-- Do not trust the documentation blindly. Karpathy says that the PyTorch documentation can be wrong or incomplete. ([0:53](https://youtu.be/t3YJ5hKiMQ0?t=3180))
+- Do not trust the documentation blindly. The PyTorch documentation can be wrong or incomplete. ([0:53](https://youtu.be/t3YJ5hKiMQ0?t=3180))
 - Smooth a noisy loss curve. Take the mean of each group of 1,000 steps and plot the means.
-- Use a real system for experiments. Plot the training loss and the validation loss, and search the hyperparameters. This lecture only guessed, and he says so.
+- Use a real system for experiments. Plot the training loss and the validation loss, and search the hyperparameters. The numbers above came from guesses, not from a search.
 
 This lecture also rebuilt the main parts of `torch.nn`: `Embedding`, `Flatten`, `Linear` and `Sequential`. From here, we can use the real ones, because we know what they do.
 

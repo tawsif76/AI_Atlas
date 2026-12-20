@@ -148,8 +148,8 @@ for k in range(20):
 
 *Gradient descent on the curve $f(x) = 3x^2 - 4x + 5$, with three step sizes.*
 
-> [!bug] The bug Karpathy made on camera: no zero grad
-> `backward()` adds to `grad`. If you do not reset the gradients, each step also contains all earlier gradients. The demo still worked, because the problem was very easy. The collected gradients acted as a very large step size. On a harder problem, this bug would cause poor training. **A network can have a bug and still seem to work.** ([2:10](https://youtu.be/VMj-3S1tku0?t=7800))
+> [!bug] A common bug: no zero grad
+> `backward()` adds to `grad`. If you do not reset the gradients, each step also contains all earlier gradients. On a very easy problem, the training can still work, because the collected gradients act as a very large step size. On a harder problem, this bug would cause poor training. **A network can have a bug and still seem to work.** ([2:10](https://youtu.be/VMj-3S1tku0?t=7800))
 
 ## 8. Micrograd and real libraries
 
